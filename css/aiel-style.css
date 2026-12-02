@@ -180,17 +180,10 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .brand-mark {
-  width: 34px;
-  height: 34px;
-  background: var(--color-cream);
-  color: var(--color-green-800);
-  display: inline-grid;
-  place-items: center;
-  font-family: var(--font-serif);
-  font-weight: 700;
-  font-size: 0.95rem;
-  letter-spacing: 0.02em;
-  border: 1px solid rgba(15,53,39,0.15);
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  display: block;
 }
 
 .nav-links {
@@ -548,36 +541,29 @@ img { max-width: 100%; height: auto; display: block; }
   margin-bottom: 1.25rem;
 }
 
+.people-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: 1.25rem;
+}
+
 .person-card {
   display: flex;
-  align-items: stretch;
-  gap: 1.5rem;
+  flex-direction: row;
+  align-items: flex-start;
   background: var(--color-surface);
   border: 1px solid var(--color-blue);
   padding: 1.4rem;
-  margin-bottom: 1.1rem;
-  height: 300px;
+  gap: 1.5rem;
 }
 
 .person-info {
   display: flex;
   flex-direction: column;
-  min-height: 0;
-}
-.person-about {
-  overflow-y: auto;
-  padding-right: 0.4rem;
   flex: 1;
-  min-height: 0;
-  /* Scrollbar styling */
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-green-300) transparent;
+  min-width: 0;
 }
-.person-about::-webkit-scrollbar { width: 6px; }
-.person-about::-webkit-scrollbar-thumb {
-  background: var(--color-green-300);
-}
-.person-about::-webkit-scrollbar-track { background: transparent; }
 @media (prefers-reduced-motion: reduce) {
   .person-card { transition: none; }
   .person-card:hover { transform: none; }
@@ -597,11 +583,11 @@ img { max-width: 100%; height: auto; display: block; }
   display: grid;
   place-items: center;
   font-family: var(--font-serif);
-  font-size: 2rem;
+  font-size: 2.25rem;
+  font-weight: 700;
   color: var(--color-green-800);
 }
 
-.person-info { flex: 1; min-width: 0; }
 .person-name {
   font-size: 1.25rem;
   font-weight: 700;
@@ -629,11 +615,8 @@ img { max-width: 100%; height: auto; display: block; }
     flex-direction: column;
     align-items: center;
     text-align: center;
-    height: auto;
-    min-height: 0;
   }
   .person-photo { width: 120px; height: 120px; }
-  .person-about { max-height: 220px; }
 }
 
 /* =========================================================================
